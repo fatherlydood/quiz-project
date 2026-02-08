@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 2: Minimal & Clean</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #FAFAFA;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: white;
+    border: 1px solid #E8E8E8;
+    border-radius: 8px;
+    padding: 56px;
+    max-width: 520px;
+    width: 100%;
+  }
+  .step {
+    font-size: 12px;
+    color: #BBB;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    font-weight: 600;
+  }
+  h1 {
+    font-size: 24px;
+    font-weight: 300;
+    color: #222;
+    margin-bottom: 4px;
+    letter-spacing: -0.5px;
+  }
+  .brand {
+    font-size: 13px;
+    color: #CCC;
+    margin-bottom: 48px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .question {
+    font-size: 18px;
+    font-weight: 400;
+    color: #444;
+    margin-bottom: 28px;
+    line-height: 1.5;
+  }
+  .option {
+    border: 1px solid #E8E8E8;
+    border-radius: 4px;
+    padding: 16px 20px;
+    margin-bottom: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: #666;
+    font-weight: 300;
+  }
+  .option:hover {
+    border-color: #222;
+    color: #222;
+  }
+  .option.selected {
+    border-color: #222;
+    background: #222;
+    color: white;
+    font-weight: 400;
+  }
+  .progress-bar {
+    margin-top: 40px;
+    height: 2px;
+    background: #F0F0F0;
+    border-radius: 1px;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 33%;
+    background: #222;
+    border-radius: 1px;
+  }
+  .label {
+    text-align: center;
+    margin-top: 40px;
+    padding: 12px;
+    background: #F5F5F5;
+    border-radius: 4px;
+    color: #BBB;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="step">02 / 06</div>
+  <h1>What's Your Coffee Personality?</h1>
+  <p class="brand">Basecamp Coffee</p>
+  <p class="question">Your ideal weekend morning looks like...</p>
+  <div class="option">Sunrise hike, then a strong coffee reward</div>
+  <div class="option selected">Sleeping in, cozy blanket, pastry in hand</div>
+  <div class="option">Up at 3am finishing a project (again)</div>
+  <div class="option">Farmers market, finding the perfect beans</div>
+  <div class="progress-bar"><div class="progress-fill"></div></div>
+  <div class="label">STYLE 2: MINIMAL & CLEAN</div>
+</div>
+</body>
+</html>

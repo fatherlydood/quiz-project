@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 3: Bold & Dramatic</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Space Grotesk', sans-serif;
+    background: #0A0A0A;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: #151515;
+    border: 1px solid #2A2A2A;
+    border-radius: 16px;
+    padding: 48px;
+    max-width: 560px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+  }
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #FF4444, #FF8800, #FFCC00);
+  }
+  .step {
+    font-size: 13px;
+    color: #FF8800;
+    font-weight: 700;
+    margin-bottom: 24px;
+    letter-spacing: 1px;
+  }
+  h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 4px;
+    letter-spacing: -1px;
+  }
+  .brand {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 40px;
+    font-weight: 600;
+  }
+  .question {
+    font-size: 20px;
+    font-weight: 600;
+    color: #DDD;
+    margin-bottom: 24px;
+  }
+  .option {
+    background: #1E1E1E;
+    border: 2px solid #2A2A2A;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: #999;
+    font-weight: 400;
+  }
+  .option:hover {
+    border-color: #FF8800;
+    color: #FFF;
+    background: #1A1200;
+  }
+  .option.selected {
+    border-color: #FF4444;
+    background: #1A0A0A;
+    color: #FF6666;
+    font-weight: 600;
+  }
+  .progress {
+    display: flex;
+    gap: 8px;
+    margin-top: 36px;
+  }
+  .bar {
+    flex: 1;
+    height: 4px;
+    background: #2A2A2A;
+    border-radius: 2px;
+  }
+  .bar.done { background: #FF8800; }
+  .bar.active { background: linear-gradient(90deg, #FF4444, #FF8800); }
+  .label {
+    text-align: center;
+    margin-top: 40px;
+    padding: 12px;
+    background: #1A1A1A;
+    border-radius: 8px;
+    color: #555;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="step">02 / 06</div>
+  <h1>What's Your Coffee Personality?</h1>
+  <p class="brand">Basecamp Coffee</p>
+  <p class="question">Your ideal weekend morning looks like...</p>
+  <div class="option">Sunrise hike, then a strong coffee reward</div>
+  <div class="option selected">Sleeping in, cozy blanket, pastry in hand</div>
+  <div class="option">Up at 3am finishing a project (again)</div>
+  <div class="option">Farmers market, finding the perfect beans</div>
+  <div class="progress">
+    <div class="bar done"></div>
+    <div class="bar active"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+  </div>
+  <div class="label">STYLE 3: BOLD & DRAMATIC</div>
+</div>
+</body>
+</html>

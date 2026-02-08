@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 1: Playful & Colorful</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #FF6B6B, #FFE66D, #4ECDC4);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: white;
+    border-radius: 24px;
+    padding: 48px;
+    max-width: 560px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+  }
+  .badge {
+    display: inline-block;
+    background: #FFE66D;
+    color: #333;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+  h1 {
+    font-size: 28px;
+    font-weight: 900;
+    color: #333;
+    margin-bottom: 8px;
+  }
+  .subtitle {
+    color: #888;
+    font-size: 16px;
+    margin-bottom: 32px;
+  }
+  .question {
+    font-size: 20px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  .option {
+    background: #F8F8F8;
+    border: 3px solid transparent;
+    border-radius: 16px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: 600;
+    color: #555;
+  }
+  .option:hover {
+    border-color: #FF6B6B;
+    background: #FFF0F0;
+    transform: translateX(4px);
+  }
+  .option.selected {
+    border-color: #4ECDC4;
+    background: #E8FBF8;
+    color: #333;
+  }
+  .progress {
+    display: flex;
+    gap: 6px;
+    margin-top: 32px;
+  }
+  .dot {
+    width: 12px; height: 12px;
+    border-radius: 50%;
+    background: #E0E0E0;
+  }
+  .dot.active { background: #FF6B6B; }
+  .dot.done { background: #4ECDC4; }
+  .label {
+    text-align: center;
+    margin-top: 40px;
+    padding: 12px;
+    background: #F0F0F0;
+    border-radius: 12px;
+    color: #999;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="badge">Question 2 of 6</div>
+  <h1>What's Your Coffee Personality?</h1>
+  <p class="subtitle">Basecamp Coffee</p>
+  <p class="question">Your ideal weekend morning looks like...</p>
+  <div class="option">Sunrise hike, then a strong coffee reward</div>
+  <div class="option selected">Sleeping in, cozy blanket, pastry in hand</div>
+  <div class="option">Up at 3am finishing a project (again)</div>
+  <div class="option">Farmers market, finding the perfect beans</div>
+  <div class="progress">
+    <div class="dot done"></div>
+    <div class="dot active"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+  </div>
+  <div class="label">STYLE 1: PLAYFUL & COLORFUL</div>
+</div>
+</body>
+</html>
